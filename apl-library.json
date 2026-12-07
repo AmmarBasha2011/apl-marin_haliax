@@ -2,7 +2,7 @@
   "name": "marin_haliax",
   "package": "marin-haliax",
   "version": "1.0.0",
-  "title": "مكتبة marin_haliax — مكتبة haliax للغة APL للغة APL",
+  "title": "مكتبة marin_haliax للغة APL",
   "description": "مكتبة haliax للغة APL. كلمات عربية للغة APL تلف حزمة haliax.",
   "entry": "marin_haliax_funcs.py",
   "license": "PSF-2.0",
